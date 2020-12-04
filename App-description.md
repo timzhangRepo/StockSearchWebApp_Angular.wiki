@@ -1,0 +1,1 @@
+<img src="https://github.com/timzhangRepo/StockApp_AndriodOreo/blob/master/Screenshot_1607105962.png" data-canonical-src="https://github.com/timzhangRepo/StockApp_AndriodOreo/blob/master/Screenshot_1607105962.png" width="200" height="400" />

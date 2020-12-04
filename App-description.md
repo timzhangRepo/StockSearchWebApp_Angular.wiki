@@ -2,3 +2,5 @@ An Angular web application, which allows user to search up stocks they like. The
 Developed by Tim Zhang, completed in Nov.2020
 
 <img src="https://github.com/timzhangRepo/StockSearchWebApp_Angular/blob/main/Screen%20Shot%202020-12-04%20at%201.44.41%20PM.png" data-canonical-src="https://github.com/timzhangRepo/StockSearchWebApp_Angular/blob/main/Screen%20Shot%202020-12-04%20at%201.44.41%20PM.png" width="400" />
+<br>
+<img src="https://github.com/timzhangRepo/StockSearchWebApp_Angular/blob/main/Screen%20Shot%202020-12-04%20at%201.44.41%20PM.png" data-canonical-src="https://github.com/timzhangRepo/StockSearchWebApp_Angular/blob/main/Screen%20Shot%202020-12-04%20at%201.44.41%20PM.png" width="400" />
